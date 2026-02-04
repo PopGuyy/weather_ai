@@ -5,7 +5,7 @@ import java.net.http.HttpResponse;
 
 public class main {
     // --- API KEYS ---
-    private static final String WEATHER_KEY = "be678e0fceee7bec161ed08cee928ee4";
+    private static final String WEATHER_KEY = "";
     private static final String AI_KEY = ""; // Replace with your key
 
     public static String getAiWeather(String city) throws Exception {
@@ -63,4 +63,5 @@ public class main {
             return "Error parsing AI response: " + raw;
         }
     }
+
 }
